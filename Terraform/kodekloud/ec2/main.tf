@@ -45,7 +45,6 @@ resource "aws_key_pair" "ssh-generated-key" {
   public_key = tls_private_key.ssh_key.public_key_openssh
 }
 
-
 resource "aws_security_group" "allow_ssh" {
     name        = "allow_ssh"
     description = "Allow SSH inbound traffic and all outbound traffic"
